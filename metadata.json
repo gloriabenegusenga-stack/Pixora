@@ -1,0 +1,6 @@
+{
+  "name": "Pixora",
+  "description": "An interactive, visually stunning Instagram-style social media platform featuring dynamic stories with slideshow viewers, post creation with full image uploads, real-time comment feeds, custom notifications, persistent profiles, explore grids, and direct messaging.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
